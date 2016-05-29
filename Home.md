@@ -1,0 +1,1 @@
+Welcome to the minecomp wiki! Take a look at the pages.
